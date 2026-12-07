@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mönsterverket</title>
+  <meta name="description" content="Hitta regeln: figurer i rad, talföljder, talmaskiner och udda ut. Logik och mönster för åk 3–6, från lätt till kluring.">
+  <meta name="theme-color" content="#1d5a96">
+  <!-- The revision: raise both with every change that goes live; the start screen shows them (core.js) -->
+  <meta name="skolappar:version" content="1">
+  <meta name="skolappar:updated" content="2026-12-06">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <!-- Skolappar's snippet: anonymous counts of how the app is used, for its maker. Remove the line to opt out. -->
+  <script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+  <main id="app" class="app">
+    <!-- Top left is Kotten's (Skolappar's home button): the bar starts to the right of it (style.css, .bar) -->
+    <header class="bar">
+      <button class="back" id="back" type="button" hidden aria-label="Tillbaka till stationerna">‹ Stationer</button>
+      <span class="score" id="score" aria-live="polite">⭐ 0</span>
+      <button class="icon" id="sound" type="button" aria-label="Ljud på" aria-pressed="true">🔊</button>
+    </header>
+
+    <!-- Start: the stations (app.js fills them in) and, closed, the part for the adult -->
+    <section class="screen" id="home">
+      <h1>Mönsterverket</h1>
+      <p class="lead">Allt här följer en regel. Hitta den – i figurer, i tal och i maskiner som gör något med talen.</p>
+      <div class="stations" id="stations"></div>
+      <p class="note">Varje station börjar på nivå 1 (åk 3–4) och klättrar till nivå 2 (åk 5–6) och <b>Kluring</b>. Ledtrådar finns i tre steg – klarar du dig utan får du en extra stjärna. Inga klockor.</p>
+      <p class="facts">Åk 3–6, matematik. En station tar ungefär fem minuter.</p>
+      <details class="adult">
+        <summary>För dig som är vuxen</summary>
+        <p><b>Lgr22, matematik åk 4–6:</b> ”Mönster i talföljder och geometriska mönster samt hur de konstrueras, beskrivs och uttrycks.” (MA.4-6.2.4) och ”Strategier för att lösa matematiska problem i elevnära situationer.” (MA.4-6.6.1)</p>
+        <p><b>Vad appen tränar:</b> att upptäcka en regel, beskriva den och använda den. Nivå 1 (åk 3–4) har en regel i taget: mönster som upprepas, lika stora hopp, maskiner som lägger till eller gångrar. Nivå 2 (åk 5–6) har två regler samtidigt, hopp som växer och maskiner i två steg. Kluringarna har tre regler på en gång, flätade talföljder och maskiner som körs baklänges.</p>
+        <p><b>Hur den fungerar:</b> varje station börjar med ett exempel. Uppgifterna görs i appen, så ingen omgång är den andra lik. Två rätt i rad på första försöket ger nästa nivå; två missar på samma uppgift visar lösningen med förklaring, och uppgiften kommer tillbaka senare i omgången. Ledtrådarna kommer i tre steg och ger aldrig svaret. Allt står i text – appen fungerar med ljudet avstängt, och rätt och fel visas med ✓ och ✗, inte bara med färg.</p>
+        <p>Samma tänkande, tre appar: <b>Mönsterverket (mönster och regler)</b>, Formlabbet (rumsuppfattning), Minnesvalvet (arbetsminne).</p>
+        <p>Inga konton, ingen reklam, inga uppgifter om barn. Stjärnor, nivåer och ljudval sparas bara på den här enheten.</p>
+        <p>Version 1 · uppdaterad 2026-12-06</p>
+      </details>
+      <p class="version" id="version"></p>
+    </section>
+  </main>
+  <script src="core.js"></script>
+  <script src="round.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

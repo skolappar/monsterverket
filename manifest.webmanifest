@@ -1,0 +1,1 @@
+{"name": "Mönsterverket", "short_name": "Mönsterverket", "start_url": "./", "display": "standalone", "background_color": "#eef4fb", "theme_color": "#1d5a96", "lang": "sv", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}
